@@ -1,23 +1,115 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T03:20:53.655Z",
-  "previousGeneratedAt": "2026-11-30T19:38:34.539Z",
+  "generatedAt": "2026-12-03T08:02:19.686Z",
+  "previousGeneratedAt": "2026-12-02T03:20:53.655Z",
   "newListings": [
     {
-      "id": "0273T0",
-      "name": "TIGER 미국3개지수액티브",
-      "market": "국내"
+      "id": "IDEV",
+      "name": "iShares Core MSCI International Developed Markets ETF",
+      "market": "미국"
     },
     {
-      "id": "0279G0",
-      "name": "ACE 미국AI TOP6 Plus",
-      "market": "국내"
+      "id": "URTH",
+      "name": "iShares MSCI World ETF",
+      "market": "미국"
     },
     {
-      "id": "0273G0",
-      "name": "IBK K-AI반도체코어테크TOP3채권혼합50",
-      "market": "국내"
+      "id": "EWC",
+      "name": "iShares MSCI Canada ETF",
+      "market": "미국"
     },
+    {
+      "id": "IEI",
+      "name": "iShares 3-7 Year Treasury Bond ETF",
+      "market": "미국"
+    },
+    {
+      "id": "EWJ",
+      "name": "iShares MSCI Japan ETF",
+      "market": "미국"
+    },
+    {
+      "id": "SPDW",
+      "name": "State Street SPDR Portfolio Developed World ex-US ETF",
+      "market": "미국"
+    },
+    {
+      "id": "VCLT",
+      "name": "Vanguard Long-Term Corporate Bond Index Fund ETF Shares",
+      "market": "미국"
+    },
+    {
+      "id": "IXUS",
+      "name": "iShares Core MSCI Total International Stock ETF",
+      "market": "미국"
+    },
+    {
+      "id": "IEUR",
+      "name": "iShares Core MSCI Europe ETF",
+      "market": "미국"
+    },
+    {
+      "id": "SPHY",
+      "name": "State Street SPDR Portfolio High Yield Bond Index ETF",
+      "market": "미국"
+    },
+    {
+      "id": "IUSB",
+      "name": "iShares Core Universal USD Bond ETF",
+      "market": "미국"
+    },
+    {
+      "id": "JMTG",
+      "name": "JPMorgan Mortgage-Backed Securities ETF",
+      "market": "미국"
+    },
+    {
+      "id": "FLXR",
+      "name": "TCW Flexible Income ETF",
+      "market": "미국"
+    },
+    {
+      "id": "SRLN",
+      "name": "State Street Blackstone Senior Loan ETF",
+      "market": "미국"
+    },
+    {
+      "id": "SPAB",
+      "name": "State Street SPDR Portfolio Aggregate Bond Index ETF",
+      "market": "미국"
+    },
+    {
+      "id": "PFFD",
+      "name": "Global X U.S. Preferred ETF",
+      "market": "미국"
+    },
+    {
+      "id": "MUD",
+      "name": "Direxion Daily MU Bear 1X Shares",
+      "market": "미국"
+    },
+    {
+      "id": "BMNU",
+      "name": "T-REX 2X Long BMNR Daily Target ETF",
+      "market": "미국"
+    },
+    {
+      "id": "LABX",
+      "name": "Tradr 2X Long ALAB Daily ETF",
+      "market": "미국"
+    },
+    {
+      "id": "CIFG",
+      "name": "Leverage Shares 2X Long CIFR Daily ETF",
+      "market": "미국"
+    },
+    {
+      "id": "ZYN",
+      "name": "PTL Limited",
+      "market": "미국"
+    }
+  ],
+  "delisted": [
     {
       "id": "XLY",
       "name": "State Street Consumer Discretionary Select Sector SPDR ETF",
@@ -39,8 +131,8 @@
       "market": "미국"
     },
     {
-      "id": "IJH",
-      "name": "iShares Core S&P Mid-Cap ETF",
+      "id": "VXUS",
+      "name": "Vanguard Total International Stock Index Fund ETF Shares",
       "market": "미국"
     },
     {
@@ -49,18 +141,28 @@
       "market": "미국"
     },
     {
-      "id": "VGIT",
-      "name": "Vanguard Intermediate-Term Treasury Index Fund ETF Shares",
+      "id": "IAU",
+      "name": "iShares Gold Trust",
       "market": "미국"
     },
     {
-      "id": "XLRE",
-      "name": "State Street Real Estate Select Sector SPDR ETF",
+      "id": "BUG",
+      "name": "Global X Cybersecurity ETF",
       "market": "미국"
     },
     {
       "id": "BNDX",
       "name": "Vanguard Total International Bond Index Fund ETF Shares",
+      "market": "미국"
+    },
+    {
+      "id": "SPXU",
+      "name": "ProShares UltraPro Short S&P500",
+      "market": "미국"
+    },
+    {
+      "id": "ETHA",
+      "name": "iShares Ethereum Trust ETF",
       "market": "미국"
     },
     {
@@ -74,8 +176,13 @@
       "market": "미국"
     },
     {
-      "id": "BEZ",
-      "name": "Tradr 2X Short Be Daily ETF",
+      "id": "HYMB",
+      "name": "State Street SPDR Nuveen ICE High Yield Municipal Bond ETF",
+      "market": "미국"
+    },
+    {
+      "id": "BITX",
+      "name": "2x Bitcoin Strategy ETF",
       "market": "미국"
     },
     {
@@ -84,198 +191,164 @@
       "market": "미국"
     },
     {
+      "id": "TSDD",
+      "name": "Graniteshares 2x Short TSLA Daily ETF",
+      "market": "미국"
+    },
+    {
+      "id": "AAOX",
+      "name": "Tradr 2X Long AAOI Daily ETF",
+      "market": "미국"
+    },
+    {
       "id": "CBRX",
       "name": "Tradr 2X Long CBRS Daily",
       "market": "미국"
-    }
-  ],
-  "delisted": [
+    },
     {
-      "id": "VGT",
-      "name": "Vanguard Information Technology Index Fund ETF Shares",
+      "id": "IREX",
+      "name": "Tradr 2X Long IREN Daily ETF",
       "market": "미국"
     },
     {
-      "id": "VCLT",
-      "name": "Vanguard Long-Term Corporate Bond Index Fund ETF Shares",
+      "id": "APLX",
+      "name": "Tradr 2X Long APLD Daily ETF",
       "market": "미국"
     },
     {
-      "id": "QLD",
-      "name": "ProShares Ultra QQQ",
-      "market": "미국"
-    },
-    {
-      "id": "JEPQ",
-      "name": "JPMorgan Nasdaq Equity Premium Income ETF",
-      "market": "미국"
-    },
-    {
-      "id": "SPDW",
-      "name": "State Street SPDR Portfolio Developed World ex-US ETF",
-      "market": "미국"
-    },
-    {
-      "id": "SHYG",
-      "name": "iShares 0-5 Year High Yield Corporate Bond ETF",
-      "market": "미국"
-    },
-    {
-      "id": "BAI",
-      "name": "iShares A.I. Innovation and Tech Active ETF",
-      "market": "미국"
-    },
-    {
-      "id": "SVIX",
-      "name": "-1x Short VIX Futures ETF",
-      "market": "미국"
-    },
-    {
-      "id": "QYLD",
-      "name": "Global X NASDAQ 100 Covered Call ETF",
-      "market": "미국"
-    },
-    {
-      "id": "BITU",
-      "name": "Proshares Ultra Bitcoin ETF",
-      "market": "미국"
-    },
-    {
-      "id": "BMNU",
-      "name": "T-REX 2X Long BMNR Daily Target ETF",
-      "market": "미국"
-    },
-    {
-      "id": "LABX",
-      "name": "Tradr 2X Long ALAB Daily ETF",
-      "market": "미국"
-    },
-    {
-      "id": "ZYN",
-      "name": "PTL Limited",
-      "market": "미국"
-    },
-    {
-      "id": "AAOG",
-      "name": "Leverage Shares 2X Long AAOI Da",
+      "id": "ASTX",
+      "name": "Tradr 2X Long ASTS Daily ETF",
       "market": "미국"
     }
   ],
-  "feeChanges": [],
+  "feeChanges": [
+    {
+      "id": "CONL",
+      "name": "GraniteShares 2x Long COIN Daily ETF",
+      "from": 1.06,
+      "to": 1.04
+    }
+  ],
   "scoreMoves": [
     {
-      "id": "PLTD",
-      "name": "Direxion Daily PLTR Bear 1X ETF",
+      "id": "INTW",
+      "name": "GraniteShares 2x Long INTC Daily ETF",
       "from": 45,
-      "to": 36
-    },
-    {
-      "id": "0117V0",
-      "name": "TIGER 코리아AI전력기기TOP3플러스",
-      "from": 51,
-      "to": 58
-    },
-    {
-      "id": "487240",
-      "name": "KODEX AI전력핵심설비",
-      "from": 56,
-      "to": 63
-    },
-    {
-      "id": "BITX",
-      "name": "2x Bitcoin Strategy ETF",
-      "from": 28,
-      "to": 21
-    },
-    {
-      "id": "491820",
-      "name": "HANARO 전력설비투자",
-      "from": 54,
-      "to": 60
-    },
-    {
-      "id": "ANDD",
-      "name": "Leverage Shares 2X Short Anthropic Daily ETF",
-      "from": 43,
-      "to": 37
-    },
-    {
-      "id": "CORD",
-      "name": "T-REX 2X Inverse CRWV Daily Target ETF",
-      "from": 35,
-      "to": 29
-    },
-    {
-      "id": "MUZ",
-      "name": "Defiance Daily Target 2X Short MU ETF",
-      "from": 36,
-      "to": 30
-    },
-    {
-      "id": "NVD",
-      "name": "Graniteshares 2x Short NVDA Daily ETF",
-      "from": 37,
       "to": 31
     },
     {
       "id": "SOXL",
       "name": "Direxion Daily Semiconductor Bull 3X Shares",
-      "from": 46,
-      "to": 52
-    },
-    {
-      "id": "0197X0",
-      "name": "SOL SK하이닉스선물단일종목인버스2X",
-      "from": 47,
-      "to": 42
-    },
-    {
-      "id": "3033.HK",
-      "name": "CSOP Hang Seng TECH Index ETF",
-      "from": 48,
-      "to": 43
-    },
-    {
-      "id": "316300",
-      "name": "ACE 싱가포르리츠",
-      "from": 51,
-      "to": 46
-    },
-    {
-      "id": "3188.HK",
-      "name": "ChinaAMC CSI 300 Index ETF",
-      "from": 51,
-      "to": 56
-    },
-    {
-      "id": "377990",
-      "name": "TIGER Fn신재생에너지",
       "from": 52,
-      "to": 57
+      "to": 41
     },
     {
-      "id": "400590",
-      "name": "SOL 글로벌탄소배출권선물ICE(합성)",
+      "id": "0279G0",
+      "name": "ACE 미국AI TOP6 Plus",
+      "from": 57,
+      "to": 67
+    },
+    {
+      "id": "BEZ",
+      "name": "Tradr 2X Short Be Daily ETF",
+      "from": 23,
+      "to": 14
+    },
+    {
+      "id": "SNXX",
+      "name": "Tradr 2X Long Sndk Daily ETF",
+      "from": 31,
+      "to": 22
+    },
+    {
+      "id": "2822.HK",
+      "name": "CSOP ETF Series - CSOP FTSE China A50 ETF",
       "from": 53,
-      "to": 48
+      "to": 45
     },
     {
-      "id": "AMZD",
-      "name": "Direxion Daily AMZN Bear 1X Shares",
-      "from": 44,
-      "to": 39
+      "id": "BOIL",
+      "name": "ProShares Ultra Bloomberg Natural Gas",
+      "from": 35,
+      "to": 27
+    },
+    {
+      "id": "CORD",
+      "name": "T-REX 2X Inverse CRWV Daily Target ETF",
+      "from": 29,
+      "to": 21
+    },
+    {
+      "id": "MULL",
+      "name": "GraniteShares 2x Long MU Daily ",
+      "from": 52,
+      "to": 44
+    },
+    {
+      "id": "MVLL",
+      "name": "GraniteShares 2x Long MRVL Daily ETF",
+      "from": 41,
+      "to": 33
+    },
+    {
+      "id": "NOWL",
+      "name": "GraniteShares 2x Long NOW Daily",
+      "from": 27,
+      "to": 19
+    },
+    {
+      "id": "NVDL",
+      "name": "GraniteShares 2x Long NVDA Daily ETF",
+      "from": 39,
+      "to": 31
+    },
+    {
+      "id": "RAM",
+      "name": "Roundhill T-REX 2x Long DRAM Daily Target ETF",
+      "from": 32,
+      "to": 24
     },
     {
       "id": "SNDQ",
       "name": "Tradr 2X Short SNDK Daily ETF",
-      "from": 41,
-      "to": 36
+      "from": 36,
+      "to": 28
     },
     {
-      "id": "XLE",
-      "name": "State Street Energy Select Sector SPDR ETF",
-      "from": 76,
-      "to": 71
+      "id": "0273G0",
+      "name": "IBK K-AI반도체코어테크TOP3채권혼합50",
+      "from": 65,
+      "to": 72
+    },
+    {
+      "id": "AXTX",
+      "name": "Tradr 2X Long AXTI Daily ETF",
+      "from": 26,
+      "to": 19
+    },
+    {
+      "id": "CRDU",
+      "name": "Tradr 2X Long CRDO Daily ETF",
+      "from": 28,
+      "to": 21
+    },
+    {
+      "id": "IRE",
+      "name": "Defiance Daily Target 2X Long IREN ETF",
+      "from": 27,
+      "to": 20
+    },
+    {
+      "id": "KORU",
+      "name": "Direxion Daily South Korea Bull 3X Shares",
+      "from": 39,
+      "to": 32
+    },
+    {
+      "id": "MSTX",
+      "name": "Defiance Daily Target 2X Long MSTR ETF",
+      "from": 28,
+      "to": 21
     }
   ]
 }
