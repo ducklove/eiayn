@@ -1,16 +1,133 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T14:14:48.925Z",
-  "previousGeneratedAt": "2026-12-23T14:12:41.997Z",
+  "generatedAt": "2026-12-25T14:11:41.723Z",
+  "previousGeneratedAt": "2026-12-24T14:14:48.925Z",
   "newListings": [
+    {
+      "id": "BOXX",
+      "name": "Alpha Architect 1-3 Month Box ETF",
+      "market": "미국"
+    },
+    {
+      "id": "XLC",
+      "name": "State Street Communication Services Select Sector SPDR ETF",
+      "market": "미국"
+    },
+    {
+      "id": "SHY",
+      "name": "iShares 1-3 Year Treasury Bond ETF",
+      "market": "미국"
+    },
+    {
+      "id": "GDXJ",
+      "name": "VanEck Junior Gold Miners ETF",
+      "market": "미국"
+    },
+    {
+      "id": "JEPQ",
+      "name": "JPMorgan Nasdaq Equity Premium Income ETF",
+      "market": "미국"
+    },
+    {
+      "id": "SH",
+      "name": "ProShares Short S&P500",
+      "market": "미국"
+    },
+    {
+      "id": "SPDW",
+      "name": "State Street SPDR Portfolio Developed World ex-US ETF",
+      "market": "미국"
+    },
+    {
+      "id": "EUFN",
+      "name": "iShares MSCI Europe Financials ETF",
+      "market": "미국"
+    },
+    {
+      "id": "GBTC",
+      "name": "Grayscale Bitcoin Trust ETF",
+      "market": "미국"
+    },
+    {
+      "id": "SPXU",
+      "name": "ProShares UltraPro Short S&P500",
+      "market": "미국"
+    },
+    {
+      "id": "SNDQ",
+      "name": "Tradr 2X Short SNDK Daily ETF",
+      "market": "미국"
+    },
+    {
+      "id": "BITB",
+      "name": "Bitwise Bitcoin ETF",
+      "market": "미국"
+    },
+    {
+      "id": "UVXY",
+      "name": "ProShares Ultra VIX Short-Term Futures ETF",
+      "market": "미국"
+    },
+    {
+      "id": "QNDX",
+      "name": "State Street SPDR Portfolio Nas",
+      "market": "미국"
+    },
+    {
+      "id": "BTC",
+      "name": "Grayscale Bitcoin Mini Trust ETF",
+      "market": "미국"
+    },
+    {
+      "id": "MULL",
+      "name": "GraniteShares 2x Long MU Daily ",
+      "market": "미국"
+    },
+    {
+      "id": "ETHE",
+      "name": "Grayscale Ethereum Staking ETF",
+      "market": "미국"
+    },
+    {
+      "id": "MUD",
+      "name": "Direxion Daily MU Bear 1X Shares",
+      "market": "미국"
+    },
+    {
+      "id": "SPAX",
+      "name": "T-REX 2X Long SPCX Daily Target ETF",
+      "market": "미국"
+    },
+    {
+      "id": "AVS",
+      "name": "Direxion Daily AVGO Bear 1X Shares",
+      "market": "미국"
+    },
+    {
+      "id": "ANTQ",
+      "name": "Defiance 2X ANT Short Daily ETF",
+      "market": "미국"
+    },
+    {
+      "id": "NBIG",
+      "name": "Leverage Shares 2X Long NBIS Daily ETF",
+      "market": "미국"
+    }
+  ],
+  "delisted": [
     {
       "id": "VIG",
       "name": "Vanguard Dividend Appreciation Index Fund ETF Shares",
       "market": "미국"
     },
     {
-      "id": "XLY",
-      "name": "State Street Consumer Discretionary Select Sector SPDR ETF",
+      "id": "VBIL",
+      "name": "Vanguard 0-3 Month Treasury Bill ETF",
+      "market": "미국"
+    },
+    {
+      "id": "VGSH",
+      "name": "Vanguard Short-Term Treasury Index Fund ETF Shares",
       "market": "미국"
     },
     {
@@ -19,18 +136,18 @@
       "market": "미국"
     },
     {
-      "id": "BUG",
-      "name": "Global X Cybersecurity ETF",
-      "market": "미국"
-    },
-    {
-      "id": "QLD",
-      "name": "ProShares Ultra QQQ",
+      "id": "INDA",
+      "name": "iShares MSCI India ETF",
       "market": "미국"
     },
     {
       "id": "BBJP",
       "name": "JPMorgan BetaBuilders Japan ETF",
+      "market": "미국"
+    },
+    {
+      "id": "EWT",
+      "name": "iShares MSCI Taiwan ETF",
       "market": "미국"
     },
     {
@@ -54,18 +171,28 @@
       "market": "미국"
     },
     {
+      "id": "BKLN",
+      "name": "Invesco Senior Loan ETF",
+      "market": "미국"
+    },
+    {
       "id": "FBND",
       "name": "Fidelity Total Bond ETF",
       "market": "미국"
     },
     {
-      "id": "XLRE",
-      "name": "State Street Real Estate Select Sector SPDR ETF",
+      "id": "FTGC",
+      "name": "First Trust Global Tactical Commodity Strategy Fund",
       "market": "미국"
     },
     {
       "id": "TFI",
       "name": "State Street SPDR Nuveen ICE Municipal Bond ETF",
+      "market": "미국"
+    },
+    {
+      "id": "CGMU",
+      "name": "Capital Group Municipal Income ETF",
       "market": "미국"
     },
     {
@@ -99,165 +226,18 @@
       "market": "미국"
     },
     {
-      "id": "ANSS",
-      "name": "Themes ETF Trust - Leverage Shares 1x Short Anthropic Daily ETF",
-      "market": "미국"
-    },
-    {
-      "id": "ANTZ",
-      "name": "Tradr 2X Short Anthropic Daily ETF",
-      "market": "미국"
-    },
-    {
-      "id": "NOWL",
-      "name": "GraniteShares 2x Long NOW Daily",
-      "market": "미국"
-    }
-  ],
-  "delisted": [
-    {
-      "id": "VEU",
-      "name": "Vanguard FTSE All-World ex-US Index Fund ETF Shares",
-      "market": "미국"
-    },
-    {
-      "id": "BOXX",
-      "name": "Alpha Architect 1-3 Month Box ETF",
-      "market": "미국"
-    },
-    {
-      "id": "PULS",
-      "name": "PGIM Ultra Short Bond ETF",
-      "market": "미국"
-    },
-    {
-      "id": "IGV",
-      "name": "iShares Expanded Tech-Software Sector ETF",
-      "market": "미국"
-    },
-    {
-      "id": "VCSH",
-      "name": "Vanguard Short-Term Corporate Bond Index Fund ETF Shares",
-      "market": "미국"
-    },
-    {
-      "id": "MTUM",
-      "name": "iShares MSCI USA Momentum Factor ETF",
-      "market": "미국"
-    },
-    {
-      "id": "SH",
-      "name": "ProShares Short S&P500",
-      "market": "미국"
-    },
-    {
-      "id": "VTIP",
-      "name": "Vanguard Short-Term Inflation-Protected Securities Index Fund ETF Shares",
-      "market": "미국"
-    },
-    {
-      "id": "JEPQ",
-      "name": "JPMorgan Nasdaq Equity Premium Income ETF",
-      "market": "미국"
-    },
-    {
-      "id": "SPDW",
-      "name": "State Street SPDR Portfolio Developed World ex-US ETF",
-      "market": "미국"
-    },
-    {
-      "id": "SCHV",
-      "name": "Schwab U.S. Large-Cap Value ETF",
-      "market": "미국"
-    },
-    {
-      "id": "SPTI",
-      "name": "State Street SPDR Portfolio Intermediate Term Treasury Index ETF",
-      "market": "미국"
-    },
-    {
-      "id": "SJNK",
-      "name": "State Street SPDR Bloomberg Short Term High Yield Bond ETF",
-      "market": "미국"
-    },
-    {
-      "id": "EWH",
-      "name": "iShares MSCI Hong Kong ETF",
-      "market": "미국"
-    },
-    {
-      "id": "SNDQ",
-      "name": "Tradr 2X Short SNDK Daily ETF",
-      "market": "미국"
-    },
-    {
-      "id": "HGER",
-      "name": "Harbor Commodity All-Weather Strategy ETF",
-      "market": "미국"
-    },
-    {
-      "id": "UVXY",
-      "name": "ProShares Ultra VIX Short-Term Futures ETF",
-      "market": "미국"
-    },
-    {
-      "id": "DOG",
-      "name": "ProShares Short Dow30",
-      "market": "미국"
-    },
-    {
-      "id": "MUD",
-      "name": "Direxion Daily MU Bear 1X Shares",
-      "market": "미국"
-    },
-    {
-      "id": "TSLQ",
-      "name": "Tradr 2X Short TSLA Daily ETF",
-      "market": "미국"
-    },
-    {
-      "id": "NBIG",
-      "name": "Leverage Shares 2X Long NBIS Daily ETF",
-      "market": "미국"
-    },
-    {
-      "id": "IRE",
-      "name": "Defiance Daily Target 2X Long IREN ETF",
+      "id": "AMZD",
+      "name": "Direxion Daily AMZN Bear 1X Shares",
       "market": "미국"
     }
   ],
   "feeChanges": [
     {
-      "id": "VXUS",
-      "name": "Vanguard Total International Stock Index Fund ETF Shares",
-      "from": 0.05,
-      "to": 0.17
+      "id": "VWO",
+      "name": "Vanguard FTSE Emerging Markets Index Fund ETF Shares",
+      "from": 0.06,
+      "to": 0.13
     }
   ],
-  "scoreMoves": [
-    {
-      "id": "0278L0",
-      "name": "SKY 미국코어반도체액티브",
-      "from": 55,
-      "to": 68
-    },
-    {
-      "id": "0286E0",
-      "name": "RISE 코리아AI데이터센터TOP10",
-      "from": 53,
-      "to": 65
-    },
-    {
-      "id": "0278H0",
-      "name": "KoAct 미국S&P500액티브",
-      "from": 56,
-      "to": 66
-    },
-    {
-      "id": "0289C0",
-      "name": "TIGER 글로벌메모리반도체TOP10",
-      "from": 60,
-      "to": 66
-    }
-  ]
+  "scoreMoves": []
 }
