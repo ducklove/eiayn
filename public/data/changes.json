@@ -1,8 +1,140 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T14:11:41.723Z",
-  "previousGeneratedAt": "2026-12-24T14:14:48.925Z",
+  "generatedAt": "2026-12-28T17:07:19.350Z",
+  "previousGeneratedAt": "2026-12-25T14:11:41.723Z",
   "newListings": [
+    {
+      "id": "ACWX",
+      "name": "iShares MSCI ACWI ex U.S. ETF",
+      "market": "미국"
+    },
+    {
+      "id": "AVEM",
+      "name": "Avantis Emerging Markets Equity ETF",
+      "market": "미국"
+    },
+    {
+      "id": "BOIL",
+      "name": "ProShares Ultra Bloomberg Natural Gas",
+      "market": "미국"
+    },
+    {
+      "id": "EWT",
+      "name": "iShares MSCI Taiwan ETF",
+      "market": "미국"
+    },
+    {
+      "id": "VCSH",
+      "name": "Vanguard Short-Term Corporate Bond Index Fund ETF Shares",
+      "market": "미국"
+    },
+    {
+      "id": "VBIL",
+      "name": "Vanguard 0-3 Month Treasury Bill ETF",
+      "market": "미국"
+    },
+    {
+      "id": "AOR",
+      "name": "iShares Core 60/40 Balanced Allocation ETF",
+      "market": "미국"
+    },
+    {
+      "id": "AOM",
+      "name": "iShares Core 40/60 Moderate Allocation ETF",
+      "market": "미국"
+    },
+    {
+      "id": "HDV",
+      "name": "iShares Core High Dividend ETF",
+      "market": "미국"
+    },
+    {
+      "id": "IGIB",
+      "name": "iShares 5-10 Year Investment Grade Corporate Bond ETF",
+      "market": "미국"
+    },
+    {
+      "id": "TFI",
+      "name": "State Street SPDR Nuveen ICE Municipal Bond ETF",
+      "market": "미국"
+    },
+    {
+      "id": "SJNK",
+      "name": "State Street SPDR Bloomberg Short Term High Yield Bond ETF",
+      "market": "미국"
+    },
+    {
+      "id": "CGMU",
+      "name": "Capital Group Municipal Income ETF",
+      "market": "미국"
+    },
+    {
+      "id": "BKLN",
+      "name": "Invesco Senior Loan ETF",
+      "market": "미국"
+    },
+    {
+      "id": "SCHO",
+      "name": "Schwab Short-Term U.S. Treasury ETF",
+      "market": "미국"
+    },
+    {
+      "id": "SPLB",
+      "name": "State Street SPDR Portfolio Long Term Corporate Bond Index ETF",
+      "market": "미국"
+    },
+    {
+      "id": "TMF",
+      "name": "Direxion Daily 20+ Year Treasury Bull 3X Shares",
+      "market": "미국"
+    },
+    {
+      "id": "PZA",
+      "name": "Invesco National AMT-Free Municipal Bond ETF",
+      "market": "미국"
+    },
+    {
+      "id": "BWX",
+      "name": "State Street SPDR Bloomberg International Treasury Bond ETF",
+      "market": "미국"
+    },
+    {
+      "id": "TSLQ",
+      "name": "Tradr 2X Short TSLA Daily ETF",
+      "market": "미국"
+    },
+    {
+      "id": "SSPC",
+      "name": "Leverage Shares 2X Short SPCX D",
+      "market": "미국"
+    },
+    {
+      "id": "SKDD",
+      "name": "GraniteShares 2x Short SK Hynix Daily ETF",
+      "market": "미국"
+    },
+    {
+      "id": "SMCX",
+      "name": "Defiance Daily Target 2X Long S",
+      "market": "미국"
+    },
+    {
+      "id": "CRMX",
+      "name": "Tradr 2X Long CRML Daily ETF",
+      "market": "미국"
+    },
+    {
+      "id": "BEZ",
+      "name": "Tradr 2X Short Be Daily ETF",
+      "market": "미국"
+    }
+  ],
+  "delisted": [
+    {
+      "id": "XLV",
+      "name": "State Street Health Care Select Sector SPDR ETF",
+      "market": "미국"
+    },
     {
       "id": "BOXX",
       "name": "Alpha Architect 1-3 Month Box ETF",
@@ -11,6 +143,11 @@
     {
       "id": "XLC",
       "name": "State Street Communication Services Select Sector SPDR ETF",
+      "market": "미국"
+    },
+    {
+      "id": "XLY",
+      "name": "State Street Consumer Discretionary Select Sector SPDR ETF",
       "market": "미국"
     },
     {
@@ -24,18 +161,13 @@
       "market": "미국"
     },
     {
-      "id": "JEPQ",
-      "name": "JPMorgan Nasdaq Equity Premium Income ETF",
+      "id": "IJH",
+      "name": "iShares Core S&P Mid-Cap ETF",
       "market": "미국"
     },
     {
       "id": "SH",
       "name": "ProShares Short S&P500",
-      "market": "미국"
-    },
-    {
-      "id": "SPDW",
-      "name": "State Street SPDR Portfolio Developed World ex-US ETF",
       "market": "미국"
     },
     {
@@ -49,23 +181,23 @@
       "market": "미국"
     },
     {
+      "id": "XLRE",
+      "name": "State Street Real Estate Select Sector SPDR ETF",
+      "market": "미국"
+    },
+    {
       "id": "SPXU",
       "name": "ProShares UltraPro Short S&P500",
       "market": "미국"
     },
     {
-      "id": "SNDQ",
-      "name": "Tradr 2X Short SNDK Daily ETF",
+      "id": "EFV",
+      "name": "iShares MSCI EAFE Value ETF",
       "market": "미국"
     },
     {
       "id": "BITB",
       "name": "Bitwise Bitcoin ETF",
-      "market": "미국"
-    },
-    {
-      "id": "UVXY",
-      "name": "ProShares Ultra VIX Short-Term Futures ETF",
       "market": "미국"
     },
     {
@@ -79,18 +211,8 @@
       "market": "미국"
     },
     {
-      "id": "MULL",
-      "name": "GraniteShares 2x Long MU Daily ",
-      "market": "미국"
-    },
-    {
       "id": "ETHE",
       "name": "Grayscale Ethereum Staking ETF",
-      "market": "미국"
-    },
-    {
-      "id": "MUD",
-      "name": "Direxion Daily MU Bear 1X Shares",
       "market": "미국"
     },
     {
@@ -109,125 +231,13 @@
       "market": "미국"
     },
     {
-      "id": "NBIG",
-      "name": "Leverage Shares 2X Long NBIS Daily ETF",
-      "market": "미국"
-    }
-  ],
-  "delisted": [
-    {
-      "id": "VIG",
-      "name": "Vanguard Dividend Appreciation Index Fund ETF Shares",
+      "id": "MSOS",
+      "name": "AdvisorShares Pure US Cannabis ETF",
       "market": "미국"
     },
     {
-      "id": "VBIL",
-      "name": "Vanguard 0-3 Month Treasury Bill ETF",
-      "market": "미국"
-    },
-    {
-      "id": "VGSH",
-      "name": "Vanguard Short-Term Treasury Index Fund ETF Shares",
-      "market": "미국"
-    },
-    {
-      "id": "IHI",
-      "name": "iShares U.S. Medical Devices ETF",
-      "market": "미국"
-    },
-    {
-      "id": "INDA",
-      "name": "iShares MSCI India ETF",
-      "market": "미국"
-    },
-    {
-      "id": "BBJP",
-      "name": "JPMorgan BetaBuilders Japan ETF",
-      "market": "미국"
-    },
-    {
-      "id": "EWT",
-      "name": "iShares MSCI Taiwan ETF",
-      "market": "미국"
-    },
-    {
-      "id": "VCLT",
-      "name": "Vanguard Long-Term Corporate Bond Index Fund ETF Shares",
-      "market": "미국"
-    },
-    {
-      "id": "JMUB",
-      "name": "JPMorgan Municipal ETF",
-      "market": "미국"
-    },
-    {
-      "id": "IGIB",
-      "name": "iShares 5-10 Year Investment Grade Corporate Bond ETF",
-      "market": "미국"
-    },
-    {
-      "id": "IGSB",
-      "name": "iShares 1-5 Year Investment Grade Corporate Bond ETF",
-      "market": "미국"
-    },
-    {
-      "id": "BKLN",
-      "name": "Invesco Senior Loan ETF",
-      "market": "미국"
-    },
-    {
-      "id": "FBND",
-      "name": "Fidelity Total Bond ETF",
-      "market": "미국"
-    },
-    {
-      "id": "FTGC",
-      "name": "First Trust Global Tactical Commodity Strategy Fund",
-      "market": "미국"
-    },
-    {
-      "id": "TFI",
-      "name": "State Street SPDR Nuveen ICE Municipal Bond ETF",
-      "market": "미국"
-    },
-    {
-      "id": "CGMU",
-      "name": "Capital Group Municipal Income ETF",
-      "market": "미국"
-    },
-    {
-      "id": "HDV",
-      "name": "iShares Core High Dividend ETF",
-      "market": "미국"
-    },
-    {
-      "id": "SCHO",
-      "name": "Schwab Short-Term U.S. Treasury ETF",
-      "market": "미국"
-    },
-    {
-      "id": "BGIA",
-      "name": "Baillie Gifford International Alpha ETF",
-      "market": "미국"
-    },
-    {
-      "id": "PZA",
-      "name": "Invesco National AMT-Free Municipal Bond ETF",
-      "market": "미국"
-    },
-    {
-      "id": "BSCV",
-      "name": "Invesco BulletShares 2031 Corporate Bond ETF",
-      "market": "미국"
-    },
-    {
-      "id": "SSPC",
-      "name": "Leverage Shares 2X Short SPCX D",
-      "market": "미국"
-    },
-    {
-      "id": "AMZD",
-      "name": "Direxion Daily AMZN Bear 1X Shares",
+      "id": "NOWL",
+      "name": "GraniteShares 2x Long NOW Daily",
       "market": "미국"
     }
   ],
@@ -235,9 +245,130 @@
     {
       "id": "VWO",
       "name": "Vanguard FTSE Emerging Markets Index Fund ETF Shares",
-      "from": 0.06,
-      "to": 0.13
+      "from": 0.13,
+      "to": 0.06
     }
   ],
-  "scoreMoves": []
+  "scoreMoves": [
+    {
+      "id": "0278L0",
+      "name": "SKY 미국코어반도체액티브",
+      "from": 68,
+      "to": 55
+    },
+    {
+      "id": "0289C0",
+      "name": "TIGER 글로벌메모리반도체TOP10",
+      "from": 66,
+      "to": 53
+    },
+    {
+      "id": "0278H0",
+      "name": "KoAct 미국S&P500액티브",
+      "from": 66,
+      "to": 57
+    },
+    {
+      "id": "0281D0",
+      "name": "PLUS 미국나스닥100",
+      "from": 73,
+      "to": 64
+    },
+    {
+      "id": "0284X0",
+      "name": "KODEX 코스닥150커버드콜액티브",
+      "from": 63,
+      "to": 55
+    },
+    {
+      "id": "0286E0",
+      "name": "RISE 코리아AI데이터센터TOP10",
+      "from": 65,
+      "to": 57
+    },
+    {
+      "id": "DRAM",
+      "name": "Roundhill Memory ETF",
+      "from": 66,
+      "to": 58
+    },
+    {
+      "id": "KORU",
+      "name": "Direxion Daily South Korea Bull 3X Shares",
+      "from": 39,
+      "to": 32
+    },
+    {
+      "id": "0167A0",
+      "name": "SOL AI반도체TOP2플러스",
+      "from": 60,
+      "to": 54
+    },
+    {
+      "id": "0192L0",
+      "name": "RISE SK하이닉스단일종목레버리지",
+      "from": 40,
+      "to": 34
+    },
+    {
+      "id": "0197W0",
+      "name": "SOL SK하이닉스단일종목레버리지",
+      "from": 40,
+      "to": 34
+    },
+    {
+      "id": "0254C0",
+      "name": "KODEX 27-12 금융채(AA-이상)액티브",
+      "from": 73,
+      "to": 67
+    },
+    {
+      "id": "122630",
+      "name": "KODEX 레버리지",
+      "from": 63,
+      "to": 57
+    },
+    {
+      "id": "123320",
+      "name": "TIGER 레버리지",
+      "from": 65,
+      "to": 59
+    },
+    {
+      "id": "152500",
+      "name": "ACE 레버리지",
+      "from": 61,
+      "to": 55
+    },
+    {
+      "id": "243880",
+      "name": "TIGER 200IT레버리지",
+      "from": 61,
+      "to": 55
+    },
+    {
+      "id": "253150",
+      "name": "PLUS 200선물레버리지",
+      "from": 60,
+      "to": 54
+    },
+    {
+      "id": "306950",
+      "name": "KODEX KRX300레버리지",
+      "from": 58,
+      "to": 52
+    },
+    {
+      "id": "449170",
+      "name": "TIGER KOFR금리액티브(합성)",
+      "from": 76,
+      "to": 70
+    },
+    {
+      "id": "465660",
+      "name": "TIGER 일본반도체FACTSET",
+      "from": 59,
+      "to": 53
+    }
+  ]
 }
